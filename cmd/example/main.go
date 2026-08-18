@@ -24,6 +24,6 @@ func run() int {
 		return 0
 	}
 
-	fmt.Println("example is a disposable Meigma OCI remediation consumer.")
+	fmt.Println("this payload must not replace an immutable OCI version.")
 	return 0
 }
